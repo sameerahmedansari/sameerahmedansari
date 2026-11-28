@@ -34,10 +34,4 @@ class SoftwareDeveloper:
 </p>
 
 ---
-
-### 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sameer_Ahmed_Ansari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sameerahmed-dev)
-
----
 *"Talk is cheap. Show me the code." — Linus Torvalds*
